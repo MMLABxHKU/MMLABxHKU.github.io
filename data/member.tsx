@@ -815,6 +815,18 @@ export const members: {
     pi: ['Xihui Liu'],
     links: [
       {
+        icon: 'webpage',
+        link: 'https://kaiyuesun98.github.io/',
+      },
+      {
+        icon: 'scholar',
+        link: 'https://scholar.google.com/citations?user=mieuBzUAAAAJ&hl=en',
+      },
+      {
+        icon: 'email',
+        link: 'mailto:kaiyue@connect.hku.hk',
+      },
+      {
         icon: 'github',
         link: 'https://github.com/KaiyueSun98',
       },
