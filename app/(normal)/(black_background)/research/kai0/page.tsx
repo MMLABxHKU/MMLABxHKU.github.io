@@ -320,7 +320,7 @@ export default function Home() {
                             <TextTip html={`\
                                 <p class="w-full leading-relaxed">
                                     "Veni, Vidi, Vici" - I came, I saw, I conquered. Just as Julius Caesar's swift victory at Zela defined strategic efficiency, we aim to conquer the "Mount Everest" of robotics: 100% reliability in real-world garment manipulation. In this mission, Veni (data collection), Vidi (model training), and Vici (real-robot inference) form a progressive, interlocking chain where every link is critical. While foundational models like Pi0<sup>1</sup> and GO-1<sup>2</sup> rely on "brute-force" scale to reach these heights, we present a resource-aware alternative. We demonstrate how to take a system from 0% to 100% reliability using a fraction of the standard cost—specifically, within 20 hours of human demonstration and 8xA100 GPUs, rather than the tens of thousands of hours and hundreds of GPUs typically required.
-                                    <br></br>
+                                    <br><br>
                                     We achieve this through a three-stage technical philosophy that optimizes the transition from seeing to conquering:
 
                                 </p>
@@ -640,7 +640,7 @@ export default function Home() {
                                             <li>
                                                 <i>
                                                     DAgger (Iterative Correction):&nbsp;
-                                                </b>
+                                                </i>
                                                 Static offline demonstrations often lack exposure to failure modes that inevitably emerge during real-world deployment<sup>1</sup><sup>,</sup><sup>2</sup><sup>,</sup><sup>3</sup>. We inject on-policy recovery trajectories - utilizing both heuristic methods and iterative DAgger - to populate these sparse regions. These "corrected" trajectories expand <span class="font-math">P<sub>train</sub></span> towards underrepresented but critical regions of <span class="font-math">P<sub>real</sub></span>. 
                                             </li>
                                             <li>

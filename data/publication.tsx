@@ -1,26 +1,3 @@
-export const publication_categories: { c1: string; c2s: string[] }[] = [
-  {
-    c1: 'Topic',
-    c2s: [
-      'Dataset/Benchmark',
-      'Embodied AI',
-      'General',
-      'Generative',
-      'Multimodality',
-      'RL',
-      'Vision',
-    ],
-  },
-  {
-    c1: 'Year',
-    c2s: ['2025', '2024', '2023', '2022', '2021', '2020', '2019', 'Previous'],
-  },
-  {
-    c1: 'PI',
-    c2s: ['Ping Luo', 'Xihui Liu', 'Hongyang Li', 'Bo Dai'],
-  },
-];
-
 export const publications: {
   title: string;
   authors: string;
@@ -29,6 +6,71 @@ export const publications: {
   keys: string[];
   pis: string[];
 }[] = [
+  {
+    title: 'EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience',
+    authors:
+      'Kunyang Lin, Xutao Wen, Jingxi Lin, Lanyong Lin, Jiaming Liu, Tianshuo Yang, Xianchi Chen, Yue Han, Yiduo Li, Zhanpeng Zhang, Ping Luo',
+    proceedings: 'arXiv 2026',
+    links: [
+      { website: 'Paper', url: 'https://arxiv.org/abs/2609.23755' },
+      { website: 'Project', url: '/egowild2dex/index.html' },
+    ],
+    keys: ['2026', 'Embodied AI'],
+    pis: ['Ping Luo'],
+  },
+  {
+    title: 'MM-Hand: A 21-DOF Multi-modal Modular Dexterous Robotic Hand with Remote Actuation',
+    authors:
+      'Zhuoheng Li, Qingquan Lin, Checheng Yu, Qiangyu Chen, Zhiqian Lan, Lutong Zhang, Hongyang Li, Ping Luo',
+    proceedings: 'arXiv 2026',
+    links: [
+      { website: 'Paper', url: 'https://arxiv.org/abs/2604.17245' },
+      { website: 'Project', url: 'https://mmlab.hk/research/MM-Hand/' },
+    ],
+    keys: ['2026', 'Embodied AI'],
+    pis: ['Ping Luo', 'Hongyang Li'],
+  },
+  {
+    title:
+      'RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies',
+    authors:
+      'Tianxing Chen, Yue Chen, Zixuan Li, Junyuan Tang, Kailun Su, Haoran Lu, Weijie Wan, Baijun Chen, Songling Liu, Haowen Yan, Honghao Su, Zhiyang Dou, Kaixuan Wang, Dandan Zhang, Yunze Liu, Yan Qin, Qiwei Liang, Qiwei Wu, Zijian Lin, Wenwei Lin, Yuran Wang, Minghua He, Tianshu Wu, Ruihai Wu, Jingquan Zhou, Kai-Chong Lei, Haibao Yu, Yuanfeng Ji, Weiyang Jin, Guanyu Lin, Xiaofan Li, Qi Xiong, Renjing Xu, Zhongyu Li, Wenhao Chai, Enze Xie, Ziwei Wang, Yao Mu, Hao Dong, Wojciech Matusik, Mingyu Ding, Wenbo Ding, Ping Luo, Masayoshi Tomizuka',
+    proceedings: 'arXiv 2026',
+    links: [
+      { website: 'Paper', url: 'https://arxiv.org/abs/2607.04434' },
+      { website: 'Project', url: 'https://robodojo-benchmark.com/' },
+    ],
+    keys: ['2026', 'Embodied AI', 'Dataset/Benchmark'],
+    pis: ['Ping Luo'],
+  },
+  {
+    title:
+      'RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation',
+    authors:
+      'Tianxing Chen, Zanxin Chen, Baijun Chen, Zijian Cai, Yibin Liu, Zixuan Li, Qiwei Liang, Xianliang Lin, Yiheng Ge, Zhenyu Gu, Weiliang Deng, Yubin Guo, Tian Nian, Xuanbing Xie, Qiangyu Chen, Kailun Su, Tianling Xu, Guodong Liu, Mengkang Hu, Huan-Ang Gao, Kaixuan Wang, Zhixuan Liang, Yusen Qin, Xiaokang Yang, Ping Luo, Yao Mu',
+    proceedings: 'ICML 2026',
+    links: [
+      { website: 'Paper', url: 'https://arxiv.org/abs/2506.18088' },
+      { website: 'Project', url: 'https://robotwin-platform.github.io/' },
+      { website: 'PMLR', url: 'https://proceedings.mlr.press/v306/chen26j.html' },
+    ],
+    keys: ['2026', 'Embodied AI', 'Dataset/Benchmark'],
+    pis: ['Ping Luo'],
+  },
+  {
+    title:
+      'SMASH: Mastering Scalable Whole-Body Skills for Humanoid Ping-Pong with Egocentric Vision',
+    authors:
+      'Junli Ren, Yinghui Li, Kai Zhang, Penglin Fu, Haoran Jiang, Yixuan Pan, Guangjun Zeng, Tao Huang, Weizhong Guo, Peng Lu, Tianyu Li, Jingbo Wang, Li Chen, Hongyang Li, Ping Luo',
+    proceedings: 'IEEE T-RO 2026',
+    links: [
+      { website: 'Paper', url: 'https://arxiv.org/abs/2604.01158' },
+      { website: 'Project', url: '/Smash/index.html' },
+      { website: 'DOI', url: 'https://doi.org/10.1109/TRO.2026.3734282' },
+    ],
+    keys: ['2026', 'Embodied AI', 'Vision'],
+    pis: ['Ping Luo', 'Hongyang Li'],
+  },
   {
     title:
       'TokenHSI: Unified Synthesis of Physical Human-Scene Interactions through Task Tokenization',
@@ -56,11 +98,11 @@ export const publications: {
       },
       {
         website: 'Page',
-        url: 'https://epiphqny.github.io/PAR-project/',
+        url: 'https://yuqingwang1029.github.io/PAR-project/',
       },
       {
         website: 'Code',
-        url: 'https://github.com/Epiphqny/PAR',
+        url: 'https://github.com/YuqingWang1029/PAR',
       },
     ],
     keys: ['2024', 'Generative'],
@@ -120,7 +162,7 @@ export const publications: {
     links: [
       { website: 'Paper', url: 'https://arxiv.org/abs/2503.06669' },
       { website: 'GitHub', url: 'https://github.com/OpenDriveLab/AgiBot-World' },
-      { website: 'Article', url: 'https://opendrivelab.com/blog/agibot-world/' },
+      { website: 'Page', url: 'https://opendrivelab.com/AgiBot-World/' },
       { website: 'bilibili', url: 'https://www.bilibili.com/video/BV1sNdGYWEBY' },
     ],
     pis: ['Hongyang Li'],
@@ -156,7 +198,7 @@ export const publications: {
     links: [
       {
         website: 'Paper',
-        url: 'https://ieeexplore.ieee.org/document/10847875',
+        url: 'https://arxiv.org/abs/2507.02299',
       },
     ],
     keys: ['2025', '3D Vision', 'Generative', 'Vision'],
@@ -173,15 +215,15 @@ export const publications: {
       },
       {
         website: 'Page',
-        url: 'https://vvictoryuki.github.io/gamefactory/',
+        url: 'https://yujiwen.github.io/gamefactory/',
       },
       {
         website: 'Code',
-        url: 'https://github.com/KwaiVGI/GameFactory',
+        url: 'https://github.com/KlingAIResearch/GameFactory',
       },
       {
         website: 'Dataset',
-        url: 'https://huggingface.co/datasets/KwaiVGI/GameFactory-Dataset',
+        url: 'https://huggingface.co/datasets/KlingTeam/GameFactory-Dataset',
       },
     ],
     keys: ['2025', 'Generative'],
@@ -320,7 +362,7 @@ export const publications: {
     authors:
       'Qin Guo, Ailing Zeng, Dongxu Yue, Ceyuan Yang, Yang Cao, Hanzhong Guo, Fei Shen, Wei Liu, Xihui Liu, Dan Xu',
     proceedings: 'ICML 2025',
-    links: [],
+    links: [{ website: 'Paper', url: 'https://proceedings.mlr.press/v267/guo25s.html' }],
     keys: ['2025', 'Generative'],
     pis: ['Xihui Liu'],
   },
@@ -1215,7 +1257,7 @@ export const publications: {
     links: [
       {
         website: 'Paper',
-        url: 'https://arxiv.org/abs/2311.17061',
+        url: 'https://arxiv.org/abs/2312.03611',
       },
       {
         website: 'Page',
@@ -1307,14 +1349,14 @@ export const publications: {
     keys: ['Embodied AI', '2023'],
   },
   {
-    title: 'HumanGaussian: Text-driven 3d Human Generation with Gaussian Splatting',
+    title: 'HumanGaussian: Text-Driven 3D Human Generation with Gaussian Splatting',
     authors:
       'Xian Liu, Xiaohang Zhan, Jiaxiang Tang, Ying Shan, Gang Zeng, Dahua Lin, Xihui Liu, Ziwei Liu',
     proceedings: 'CVPR 2024',
     links: [
       {
         website: 'Paper',
-        url: 'https://arxiv.org/abs/2312.03611',
+        url: 'https://arxiv.org/abs/2311.17061',
       },
       {
         website: 'Page',
@@ -1569,7 +1611,7 @@ export const publications: {
     links: [
       {
         website: 'Paper',
-        url: 'https://arxiv.org/abs/2307.06350',
+        url: 'https://arxiv.org/abs/2307.06350v2',
       },
       {
         website: 'Page',
@@ -3320,7 +3362,7 @@ export const publications: {
   {
     title: 'Deep Learning Face Attributes in the Wild',
     authors: 'Ziwei Liu, Ping Luo, Xiaogang Wang, Xiaoou Tang',
-    proceedings: 'ICCV',
+    proceedings: 'ICCV 2015',
     links: [
       {
         website: 'Paper',
@@ -9686,5 +9728,30 @@ export const publications: {
     ],
     keys: ['General', 'General'],
     pis: ['Ping Luo'],
+  },
+];
+
+const years = publications.flatMap(paper => paper.keys.filter(key => /^\d{4}$/.test(key)));
+
+export const publication_categories: { c1: string; c2s: string[] }[] = [
+  {
+    c1: 'Topic',
+    c2s: [
+      'Dataset/Benchmark',
+      'Embodied AI',
+      'General',
+      'Generative',
+      'Multimodality',
+      'RL',
+      'Vision',
+    ],
+  },
+  {
+    c1: 'Year',
+    c2s: [...new Set(years)].sort().reverse().concat('Previous'),
+  },
+  {
+    c1: 'PI',
+    c2s: ['Ping Luo', 'Xihui Liu', 'Hongyang Li', 'Bo Dai'],
   },
 ];

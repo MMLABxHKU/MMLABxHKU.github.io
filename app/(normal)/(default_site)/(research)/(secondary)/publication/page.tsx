@@ -136,9 +136,11 @@ export default function Home() {
                                                                     <CardTitle className="text-xl">{publication.title}</CardTitle>
                                                                     <CardDescription>{publication.authors}</CardDescription>
                                                                 </CardHeader>
-                                                                <CardContent>
-                                                                    <p>{publication.proceedings}</p>
-                                                                </CardContent>
+                                                                {publication.proceedings !== 'none' && (
+                                                                    <CardContent>
+                                                                        <p>{publication.proceedings}</p>
+                                                                    </CardContent>
+                                                                )}
                                                                 <div className="flex flex-col lg:flex-row justify-between gap-3">
                                                                     <CardFooter className="flex flex-row gap-3 flex-wrap">
                                                                         {publication.links.map((link) => (

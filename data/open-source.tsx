@@ -32,8 +32,8 @@ export const open_sources: {
     tags: ['Manipulation'],
     links: [
       {
-        website: 'Blog',
-        url: 'https://opendrivelab.com/blog/agibot-world/',
+        website: 'Page',
+        url: 'https://opendrivelab.com/AgiBot-World/',
       },
       {
         website: 'Github',
@@ -362,8 +362,8 @@ export const open_sources: {
     tags: ['Manipulation'],
     links: [
       {
-        website: 'Blog',
-        url: 'https://opendrivelab.com/blog/agibot-world/',
+        website: 'Page',
+        url: 'https://opendrivelab.com/AgiBot-World/',
       },
       {
         website: 'Github',
@@ -492,10 +492,6 @@ export const open_sources: {
         url: 'https://arxiv.org/abs/2405.14224',
       },
       {
-        website: 'Page',
-        url: 'https://tyshiwo1.github.io/DiM/',
-      },
-      {
         website: 'Github',
         url: 'https://github.com/tyshiwo1/DiM-DiffusionMamba',
       },
@@ -564,16 +560,16 @@ export const open_sources: {
       },
       {
         website: 'Page',
-        url: 'https://vvictoryuki.github.io/gamefactory/',
+        url: 'https://yujiwen.github.io/gamefactory/',
       },
       {
         website: 'Github',
-        url: 'https://github.com/KwaiVGI/GameFactory',
+        url: 'https://github.com/KlingAIResearch/GameFactory',
       },
     ],
-    keys: ['Project', '2024'],
+    keys: ['Project', '2025'],
     pis: ['Xihui Liu'],
-    githubstars: 'https://img.shields.io/github/stars/KwaiVGI/GameFactory?style=social',
+    githubstars: 'https://img.shields.io/github/stars/KlingAIResearch/GameFactory?style=social',
     img: 'https://mmlabassets.github.io/open-source/gamefactory.jpg',
     id: 'gamefactory',
   },
@@ -676,12 +672,12 @@ export const open_sources: {
       },
       {
         website: 'Github',
-        url: 'https://github.com/Epiphqny/PAR',
+        url: 'https://github.com/YuqingWang1029/PAR',
       },
     ],
     keys: ['Project', '2024'],
     pis: ['Xihui Liu'],
-    githubstars: 'https://img.shields.io/github/stars/Epiphqny/PAR?style=social',
+    githubstars: 'https://img.shields.io/github/stars/YuqingWang1029/PAR?style=social',
     img: 'https://mmlabassets.github.io/open-source/PAR.jpg',
     id: 'PAR',
   },
@@ -811,17 +807,13 @@ export const open_sources: {
         url: 'https://arxiv.org/abs/2306.03908',
       },
       {
-        website: 'Page',
-        url: 'https://yhyang-myron.github.io/SAM3D-website/',
-      },
-      {
         website: 'Github',
-        url: 'https://github.com/Pointcept/SAM3D',
+        url: 'https://github.com/Pointcept/SegmentAnything3D',
       },
     ],
     keys: ['Project', '2023', 'Highlight'],
     pis: ['Xihui Liu'],
-    githubstars: 'https://img.shields.io/github/stars/Pointcept/SAM3D?style=social',
+    githubstars: 'https://img.shields.io/github/stars/Pointcept/SegmentAnything3D?style=social',
     img: 'https://mmlabassets.github.io/open-source/SAM3D.jpg',
     id: 'SAM3D',
   },
@@ -834,7 +826,7 @@ export const open_sources: {
     links: [
       {
         website: 'Paper',
-        url: 'https://arxiv.org/abs/2307.06350',
+        url: 'https://arxiv.org/abs/2307.06350v2',
       },
       {
         website: 'Page',

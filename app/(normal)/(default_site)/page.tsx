@@ -13,9 +13,8 @@ import Image from 'next/image'
 
 
 import { FadeIn } from "@/components/animation/fade-in"
+import { ResearchHighlights } from "@/components/research-highlights"
 import { RollinggText1 } from "@/components/animation/rolling-text-1"
-import { RollinggText2 } from "@/components/animation/rolling-text-2"
-import { RollinggText3 } from "@/components/animation/rolling-text-3"
 
 
 
@@ -35,14 +34,10 @@ export default function Home() {
                         className="object-cover object-center bg-gradient-loading select-none group-hover:scale-105 transition delay-100 duration-200"
                     />
                 </div>
-                <div className="w-full px-6 xl:px-0 max-w-7xl flex absolute flex-col gap-6 items-start">
-                    <h1 className="font-bold text-t0 text-white">
-                        <FadeIn>Multimedia</FadeIn>
-                    </h1>
-                    <h1 className="font-bold text-t0 text-white">
-                        <FadeIn>Laboratory</FadeIn>
-                    </h1>
-                </div>
+                <h1 className="absolute flex w-full max-w-7xl flex-col items-start gap-6 px-6 text-[min(15vw,3.75rem)] leading-none font-bold text-white sm:text-7xl md:text-8xl lg:text-9xl xl:px-0">
+                    <FadeIn>Multimedia</FadeIn>
+                    <FadeIn>Laboratory</FadeIn>
+                </h1>
             </div>
 
 
@@ -50,8 +45,6 @@ export default function Home() {
                 <div className="w-full px-6 flex flex-row justify-center pt-32 pb-32 lg:pb-16 bg-gradient-to-br from-morange/60 via-mred/40 to-mblue/60 bg-fixed">
                     <h1 className='max-w-7xl w-full flex flex-row font-bold text-t0'>
                         <RollinggText1/>
-                        {/* <RollinggText2/>
-                        <RollinggText3/>*/}
                     </h1>
                 </div>
             </FadeIn>
@@ -75,6 +68,8 @@ export default function Home() {
             </FadeIn>   
 
             
+            <ResearchHighlights onHomepage />
+
             <div className="w-full flex flex-col lg:flex-row scroll-mt-32" id="MMLab@HKU">
                 <div className="flex-2/5 min-h-96 relative">
                     <Image
@@ -96,7 +91,7 @@ export default function Home() {
                         </FadeIn>
                         <div className="flex justify-end mt-6">
                             <FadeIn>
-                                <Link href="#" className="text-[#b5a774] animated-underline">Explore</Link>
+                                <Link href="/about-us" className="text-[#b5a774] animated-underline">Explore</Link>
                                 <span className="text-[#b5a774]">&nbsp;{'>'}</span>
                             </FadeIn>
                         </div>

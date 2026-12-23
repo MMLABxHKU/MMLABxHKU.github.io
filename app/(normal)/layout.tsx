@@ -1,125 +1,56 @@
-import type { Metadata } from "next";
-import * as React from "react"
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import {
-    Sheet,
-    SheetContent,
-    SheetDescription,
-    SheetHeader,
-    SheetTitle,
-    SheetTrigger,
-} from "@/components/ui/homesheet"
+import type { ReactNode } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { ChevronsUp } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
+import '../globals.css';
 
+const navigation = [
+  { title: 'About Us', href: '/about-us' },
+  { title: 'Research', href: '/research' },
+  { title: 'Member', href: '/member' },
+  { title: 'Join', href: '/about-us#career', className: 'hidden md:block' },
+];
 
-
-import Image from 'next/image'
-import "../globals.css";
-
-
-
-// header
-const headers: { title: string; href: string; classname: string; }[] = [
-    {
-        title: "About Us",
-        href: "/about-us",
-        classname: "",
-    },
-    // {
-    //     title: "Member",
-    //     href: "/member",
-    //     classname: "hidden md:block",
-    // },
-    {
-        title: "Research",
-        href: "/research",
-        classname: "",
-
-    },
-    {
-        title: "Event",
-        href: "/research#event",
-        classname: "",
-
-    },
-    {
-        title: "Join",
-        href: "/about-us#career",
-        classname: "hidden md:block",
-    },
-]
-
-
-
-export default function RootLayout({
-    children,
-}: Readonly<{
-    children: React.ReactNode;
-}>) {
-    return (
-        <div>
-
-                    
-            <header>
-                <div className="fixed flex flex-row gap-3 m-6 z-20 flex-wrap">
-                    <Button asChild className="bg-background text-foreground hover:bg-white group">
-                        <Link href="/" className="select-none">
-                            <Image
-                                src="/logo/HKU_MMLAB.png"
-                                alt="MMLab"
-                                width={24}
-                                height={24}
-                                className="group-hover:scale-125 transition delay-100 duration-200"
-                            />
-                        </Link>
-                    </Button>
-                    {headers.map((header) => (
-                        <Button asChild key={header.title} className={"bg-background text-foreground hover:bg-mred hover:text-white " + header.classname}>
-                            <Link href={header.href} className="select-none">{header.title}</Link>
-                        </Button>
-                    ))}
-                    {/* <Sheet>
-                        <SheetTrigger asChild>
-                            <Button asChild key={headers[0].title} className="bg-background text-foreground hover:bg-amber-400 md:hidden">
-                                <Button className="select- hover:cursor-pointer">{headers[0].title}</Button>
-                            </Button>
-                        </SheetTrigger>
-                        <SheetContent side="left">
-                            <SheetHeader>
-                                <SheetTitle className="hidden">hidden</SheetTitle>
-                                <SheetDescription className="hidden">
-                                hidden
-                                </SheetDescription>
-                            </SheetHeader>
-                            <div className="fixed flex flex-col gap-3 m-6">
-                                {headers.map((header) => (
-                                    <Button asChild key={header.title} className="bg-background text-foreground hover:bg-amber-400">
-                                        <Link href={header.href} className="select-none">
-                                            <div className="w-full flex justify-start">{header.title}</div>
-                                        </Link> 
-                                    </Button>
-                                ))}
-                            </div>
-                        </SheetContent>
-                    </Sheet> */}
-                </div>
-                <div className="fixed right-0 bottom-0 m-6 z-20">
-                    <Link href="#" className="bg-background text-foreground hover:bg-mred hover:text-background rounded-full flex justify-center items-center p-2 select-none">
-                        <span>
-                            <svg fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="size-6">
-                                <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 18.75 7.5-7.5 7.5 7.5" />
-                                <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 7.5-7.5 7.5 7.5" />
-                            </svg>
-                        </span>
-                    </Link>
-                </div>
-            </header>
-
-
-
-            {children}
-            
-
-        </div>
-    );
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return (
+    <div>
+      <header>
+        <nav className="fixed z-20 mx-3 my-6 flex flex-wrap gap-1.5 max-sm:[&>a]:px-2 sm:mx-6 sm:gap-3">
+          <Button asChild className="group bg-background text-foreground hover:bg-white">
+            <Link href="/">
+              <Image
+                src="/logo/HKU_MMLAB.png"
+                alt="MMLab"
+                width={24}
+                height={24}
+                className="transition delay-100 duration-200 group-hover:scale-125"
+              />
+            </Link>
+          </Button>
+          {navigation.map(({ title, href, className }) => (
+            <Button
+              asChild
+              key={href}
+              className={cn(
+                'bg-background text-foreground hover:bg-mred hover:text-white',
+                className
+              )}
+            >
+              <Link href={href}>{title}</Link>
+            </Button>
+          ))}
+        </nav>
+        <Link
+          href="#"
+          aria-label="Back to top"
+          className="fixed right-6 bottom-6 z-20 rounded-full bg-background p-2 text-foreground hover:bg-mred hover:text-background"
+        >
+          <ChevronsUp strokeWidth={1.5} />
+        </Link>
+      </header>
+      {children}
+    </div>
+  );
 }
